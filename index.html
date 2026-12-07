@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6f7">
+  <meta name="description" content="SketchLime — محرّر مرئي لتصدير Flutter/Dart، وAndroid بلغة Java، وiPhone بلغة Swift.">
+  <title>SketchLime — منشئ تطبيقات بالبلوكات</title>
+  <link rel="icon" type="image/png" href="imgs/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="landing-page" id="landing-view">
+    <header class="landing-nav">
+      <a class="brand" href="#" aria-label="SketchLime">
+        <img class="brand-logo brand-wordmark" src="imgs/logo.png" alt="SketchLime">
+      </a>
+      <nav class="landing-links" aria-label="التنقل">
+        <a href="#landing-features">المميزات</a>
+        <a href="#landing-how">كيف يعمل</a>
+      </nav>
+      <div class="landing-nav-actions"><button class="top-button theme-toggle" type="button" data-theme-toggle aria-label="التبديل إلى الوضع الداكن"><span data-theme-icon>☾</span></button><button class="top-button account-trigger" type="button" data-open-account><img class="account-trigger-avatar" alt="" hidden><span class="account-trigger-fallback" hidden></span><span class="account-trigger-label">تسجيل الدخول</span></button></div>
+    </header>
+    <section class="landing-hero">
+      <div class="landing-copy">
+        <span class="landing-kicker"><i></i> Flutter · Dart / Android · Java / iPhone · Swift</span>
+        <h1>حول فكرتك الى تطبيق حقيقي,<br><em>بلوكاً بعد بلوك.</em></h1>
+        <p>صمّم واجهتك واربط أحداثها ببلوكات مرئية، ثم نزّل مشروع Flutter/Dart أو Android بلغة Java أو iPhone بلغة Swift.</p>
+        <div class="landing-actions">
+          <button class="landing-primary" id="start-building" type="button">ابدأ الآن <span>←</span></button>
+          <button class="landing-secondary" id="view-projects" type="button">مشاريعي</button>
+        </div>
+        <div class="landing-platforms"><span>صيغ متعددة</span><b>Android · Java</b><i>·</i><b>iPhone · Swift</b><i>·</i><b>Flutter</b></div>
+      </div>
+      <div class="landing-art" aria-label="صورة توضيحية لمحرر SketchLime">
+        <div class="art-glow"></div>
+        <div class="art-window">
+          <div class="art-window-bar"><span></span><span></span><span></span><b>SketchLime Studio</b><small>Flutter</small></div>
+          <div class="art-editor">
+            <div class="art-toolbox"><small>WIDGETS</small><span><i>T</i> Text</span><span><i>▭</i> Button</span><span><i>⌨</i> TextField</span><small>EVENT BLOCKS</small><span class="art-action">✦ Show message</span><span class="art-action purple">T Change text</span></div>
+            <div class="art-stage"><div class="art-phone"><span class="art-notch"></span><small>9:41　● ●</small><b>My first app</b><strong>Hello, world!</strong><span class="art-demo-button">Tap me</span><i></i></div></div>
+            <div class="art-inspector"><small>PROPERTIES</small><b>Button</b><span>Label</span><i></i><span>Color</span><em></em><span>On tap</span><i></i></div>
+          </div>
+          <div class="art-window-foot"><span>● Live preview</span><span>main.dart</span><span>Run&nbsp; ▸</span></div>
+        </div>
+        <div class="art-float-card"><span>✓</span><div><b>جاهز للتصدير</b><small>Flutter · Android + iOS</small></div></div>
+      </div>
+    </section>
+    <section class="landing-features" id="landing-features">
+      <div class="landing-section-heading"><span>كل ما تحتاجه في مكان واحد</span><h2>مميزات SketchLime</h2><p>صمّم تطبيقك بصرياً، احتفظ بمشاريعك، ثم صدّر ملفات المصدر إلى بيئة التطوير المناسبة.</p></div>
+      <div class="landing-feature-grid">
+        <article class="landing-feature"><span class="feature-icon">✦</span><h3>واجهة سهلة وخفيفة</h3><p>أدوات مرتبة ومعاينة مباشرة تساعدك على البدء بتصميم التطبيق دون تعقيد.</p></article>
+        <article class="landing-feature"><span class="feature-icon purple">▣</span><h3>تعمل على مختلف الشاشات</h3><p>استخدم الموقع من الهاتف أو الجهاز اللوحي أو الكمبيوتر، بتصميم يتكيف مع حجم الشاشة.</p></article>
+        <article class="landing-feature"><span class="feature-icon blue">◇</span><h3>Android وiPhone</h3><p>أنشئ مشروع Android بلغة Java أو iPhone بلغة SwiftUI، أو اختر Flutter/Dart للمنصتين.</p></article>
+        <article class="landing-feature"><span class="feature-icon purple">☁</span><h3>حفظ واستعادة اختيارية</h3><p>أنشئ حساباً لحفظ مشروعك في السحابة واستعادته لاحقاً، أو تابع الحفظ على جهازك.</p></article>
+        <article class="landing-feature"><span class="feature-icon blue">⌘</span><h3>برمجة مرئية بالبلوكات</h3><p>اربط أحداث الأزرار ببلوكات مثل عرض رسالة أو تغيير نص أو إظهار قيمة حقل الإدخال.</p></article>
+        <article class="landing-feature"><span class="feature-icon">↓</span><h3>تنزيل ونقل المشروع</h3><p>نزّل ملفات المصدر وافتحها في Android Studio أو Xcode أو Flutter، ثم أكمل تطويرها هناك.</p></article>
+      </div>
+    </section>
+    <section class="landing-how" id="landing-how">
+      <div class="landing-section-heading landing-how-heading"><span>من الحساب إلى التطبيق</span><h2>كيف يعمل SketchLime؟</h2><p>خطوات بسيطة توضّح لك رحلة إنشاء المشروع وتطويره داخل الموقع.</p></div>
+      <div class="landing-steps-grid">
+        <article class="landing-step-card">
+          <div class="step-preview">
+            <div class="mini-window-bar"><span></span><span></span><span></span><b>SketchLime · الحساب</b></div>
+            <div class="mini-account-screen" role="img" aria-label="معاينة توضيحية لصفحة إنشاء حساب SketchLime">
+              <span class="mini-screen-eyebrow">حفظ واستعادة المشاريع</span>
+              <b class="mini-account-title">حساب SketchLime</b>
+              <span class="mini-account-copy">أنشئ حساباً لحفظ مشاريعك واستعادتها لاحقاً.</span>
+              <span class="mini-field-label">البريد الإلكتروني</span><i class="mini-field">name@example.com</i>
+              <span class="mini-field-label">كلمة المرور</span><i class="mini-field mini-password">••••••••</i>
+              <strong class="mini-primary">إنشاء حساب</strong>
+              <small class="mini-account-link">لدي حساب بالفعل · تسجيل الدخول</small>
+            </div>
+          </div>
+          <div class="step-caption"><span>01</span><div><h3>أنشئ حساباً أو ابدأ مباشرة</h3><p>الحساب اختياري؛ أنشئه إذا أردت حفظ نسخة سحابية واستعادتها لاحقاً.</p></div></div>
+        </article>
+        <article class="landing-step-card">
+          <div class="step-preview">
+            <div class="mini-window-bar"><span></span><span></span><span></span><b>SketchLime · المشاريع</b></div>
+            <div class="mini-project-screen" role="img" aria-label="معاينة توضيحية لمكتبة المشاريع وإنشاء مشروع">
+              <div class="mini-project-top"><b>Sketch<span>Lime</span></b><small>حسابي　 ◐</small></div>
+              <div class="mini-project-heading"><b>المشاريع</b><span>٣ مشاريع</span></div>
+              <div class="mini-project-search">⌕　 ابحث عن مشروع...</div>
+              <div class="mini-project-row"><i>▣</i><span><b>تطبيقي الأول</b><small>Android + iOS · تم التعديل الآن</small></span><em>‹</em></div>
+              <div class="mini-project-row muted-row"><i>▣</i><span><b>متجر إلكتروني</b><small>Flutter · قبل يومين</small></span><em>‹</em></div>
+              <strong class="mini-new-project">＋ مشروع جديد</strong>
+            </div>
+          </div>
+          <div class="step-caption"><span>02</span><div><h3>أنشئ مشروعاً جديداً</h3><p>من مكتبة المشاريع، ابدأ مشروعاً أو افتح مشروعاً سابقاً وتابع العمل عليه.</p></div></div>
+        </article>
+        <article class="landing-step-card">
+          <div class="step-preview">
+            <div class="mini-window-bar"><span></span><span></span><span></span><b>SketchLime · محرر البلوكات</b></div>
+            <div class="mini-editor-screen" role="img" aria-label="معاينة توضيحية لمحرر تصميم التطبيق وبرمجته بالبلوكات">
+              <div class="mini-editor-top"><b>تطبيقي الأول</b><span>View　 Event　 Component</span><em>تنزيل ↓</em></div>
+              <div class="mini-editor-body">
+                <div class="mini-toolbox"><small>عناصر المشروع</small><i>▦　نص</i><i>▭　زر</i><i>⌨　إدخال</i><small>بلوكات الأحداث</small><i class="mini-event">✦　عرض رسالة</i><i class="mini-event purple-event">T　تغيير نص</i></div>
+                <div class="mini-editor-stage"><div class="mini-phone"><small>9:41　●</small><b>تطبيقي الأول</b><strong>أهلاً بك!</strong><i>اضغط هنا</i></div></div>
+                <div class="mini-inspector"><small>الخصائص</small><b>إعدادات الزر</b><span>النص</span><i></i><span>اللون</span><em></em><span>عند الضغط</span><i></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="step-caption"><span>03</span><div><h3>صمّم وبرمج ثم نزّل</h3><p>أضف العناصر واربطها بالبلوكات، ثم نزّل ملفات المصدر بالصيغة المناسبة.</p></div></div>
+        </article>
+      </div>
+      <div class="landing-how-action"><button class="landing-primary" id="landing-projects-cta" type="button">ابدأ إنشاء مشروعك <span>←</span></button></div>
+    </section>
+    <footer class="landing-footer"><a class="brand" href="#" aria-label="SketchLime"><img class="brand-logo" src="imgs/logo.png" alt=""><span>Sketch<span>Lime</span></span></a><span>صُمّم لبناء تطبيقاتك، خطوةً خطوة.</span></footer>
+  </main>
+
+  <main class="project-hub is-hidden" id="projects-view" hidden>
+    <header class="hub-nav">
+      <a class="brand" href="#" aria-label="SketchLime">
+        <img class="brand-logo brand-wordmark" src="imgs/logo.png" alt="SketchLime">
+      </a>
+      <div class="hub-nav-actions"><button class="top-button theme-toggle" type="button" data-theme-toggle aria-label="تغيير المظهر"><span data-theme-icon>☾</span></button><button class="top-button account-trigger" type="button" data-open-account><img class="account-trigger-avatar" alt="" hidden><span class="account-trigger-fallback" hidden></span><span class="account-trigger-label">تسجيل الدخول</span></button><button class="top-button" id="back-to-home" type="button">الرئيسية</button></div>
+    </header>
+    <section class="projects-content">
+      <button class="restore-projects-banner" type="button" data-open-account>
+        <span class="restore-icon">⟳</span><span><b>استعادة المشاريع</b><small>استرجع مشروعك من حسابك في خطوات بسيطة</small></span><i>‹</i>
+      </button>
+      <div class="projects-heading"><div><span class="overline">مساحة العمل</span><h1>المشاريع <small id="project-total">0</small></h1></div><label class="sort-picker" for="project-sort">ترتيب <select id="project-sort" aria-label="ترتيب المشاريع"><option value="recent">الأحدث</option><option value="name">أبجدياً</option></select></label></div>
+      <div class="projects-search"><span>⌕</span><input id="project-search" type="search" placeholder="ابحث عن مشروع..." aria-label="ابحث عن مشروع"><button type="button" id="clear-project-search" aria-label="مسح البحث">×</button></div>
+      <div class="project-list" id="project-list"></div>
+      <div class="projects-empty is-hidden" id="projects-empty" hidden><span>▧</span><h2 id="projects-empty-title">لا توجد مشاريع بعد</h2><p id="projects-empty-copy">أنشئ أول مشروع لك وابدأ تصميم تطبيقك بالبلوكات.</p><button class="landing-primary" type="button" data-create-project>إنشاء مشروع</button></div>
+    </section>
+    <button class="new-project-fab" type="button" data-create-project><span>＋</span> مشروع جديد</button>
+  </main>
+
+  <header class="topbar is-hidden" id="editor-topbar" hidden>
+    <a class="brand" href="#" aria-label="SketchLime">
+      <img class="brand-logo brand-wordmark" src="imgs/logo.png" alt="SketchLime">
+    </a>
+    <div class="project-title">
+      <label for="project-name">المشروع</label>
+      <input id="project-name" type="text" value="تطبيقي الأول" maxlength="40" aria-label="اسم المشروع">
+      <span class="project-package" id="project-package">com.sketchlime.myapp</span>
+      <span class="save-state" id="save-state"><i></i> محفوظ</span>
+    </div>
+    <div class="top-actions">
+      <label class="target-picker"><span>المنصة</span><select id="target-platform" aria-label="منصة التطبيق الناتج"><option value="android">Android</option><option value="ios">iOS</option><option value="both" selected>Android + iOS</option></select></label>
+      <button class="top-button theme-toggle" id="theme-toggle" type="button" data-theme-toggle aria-label="التبديل إلى الوضع الداكن" title="تغيير المظهر"><span data-theme-icon>☾</span></button>
+      <button class="top-button account-button account-trigger" type="button" data-open-account><img class="account-trigger-avatar" alt="" hidden><span class="account-trigger-fallback" hidden></span><span class="account-trigger-label">تسجيل الدخول</span></button>
+      <button class="top-button back-projects-button" id="back-to-projects" type="button">مشاريعي</button>
+      <button class="top-button" id="save-button" type="button" title="حفظ على هذا الجهاز">حفظ</button>
+      <button class="top-button export-button" id="export-button" type="button">تنزيل المشروع <span>↓</span></button>
+    </div>
+  </header>
+
+  <main class="builder-layout is-hidden" id="editor-view" hidden>
+    <aside class="toolbox panel">
+      <div class="panel-heading">
+        <div><span class="overline">صندوق الأدوات</span><h2>عناصر المشروع</h2></div>
+        <span class="toolbox-mark">▦</span>
+      </div>
+      <div class="palette-mode" id="palette-mode"><span class="palette-mode-indicator"></span><span id="palette-mode-label">Widgets</span></div>
+      <div class="palette-content" id="design-palette" role="tabpanel">
+        <p class="palette-help">Widgets · اضغط لإضافة عنصر أو اسحبه إلى المعاينة.</p>
+        <button class="palette-block ui-block block-text" type="button" draggable="true" data-component-type="text">
+          <span class="block-symbol">T</span><span><b>نص</b><small>عنوان أو وصف</small></span><i>＋</i>
+        </button>
+        <button class="palette-block ui-block block-button" type="button" draggable="true" data-component-type="button">
+          <span class="block-symbol">▭</span><span><b>زر</b><small>عنصر تفاعلي</small></span><i>＋</i>
+        </button>
+        <button class="palette-block ui-block block-input" type="button" draggable="true" data-component-type="input">
+          <span class="block-symbol">⌨</span><span><b>حقل إدخال</b><small>إدخال نص من المستخدم</small></span><i>＋</i>
+        </button>
+      </div>
+      <div class="palette-content is-hidden" id="logic-palette" role="tabpanel" hidden>
+        <p class="palette-help">Logic blocks · أضف الأوامر إلى حدث الزر.</p>
+        <button class="palette-block logic-block logic-toast" type="button" draggable="true" data-action-type="toast">
+          <span class="block-symbol">✦</span><span><b>اعرض رسالة</b><small>إظهار إشعار قصير</small></span><i>＋</i>
+        </button>
+        <button class="palette-block logic-block logic-set-text" type="button" draggable="true" data-action-type="setText">
+          <span class="block-symbol">T</span><span><b>غيّر النص</b><small>تحديث عنصر نصي</small></span><i>＋</i>
+        </button>
+        <button class="palette-block logic-block logic-input" type="button" draggable="true" data-action-type="showInput">
+          <span class="block-symbol">⌨</span><span><b>اعرض قيمة الإدخال</b><small>أظهر ما كتبه المستخدم</small></span><i>＋</i>
+        </button>
+      </div>
+      <div class="toolbox-tip"><span>✳</span><p><b>فكرة:</b> ابدأ بعناصر الواجهة، ثم أضف بلوكات المنطق لتحديد ما يحدث عند الضغط.</p></div>
+      <div class="toolbox-foot">SKETCHLIME <span>·</span> FLUTTER BUILDER</div>
+    </aside>
+
+    <section class="workspace panel" aria-label="مساحة بناء التطبيق">
+      <div class="workspace-header">
+        <div class="screen-info">
+          <span class="screen-icon">▣</span>
+          <div><span class="overline">الشاشة 01</span><h1>الشاشة الرئيسية</h1></div>
+          <span class="screen-tag" id="screen-file-name">main.dart</span>
+        </div>
+        <div class="view-tabs" role="tablist" aria-label="مساحات التحرير">
+          <button type="button" class="view-tab is-active" role="tab" aria-selected="true" data-view="design-view">View</button>
+          <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="logic-view">Event <span class="action-count">0</span></button>
+          <button type="button" class="view-tab" role="tab" aria-selected="false" data-view="component-view">Component</button>
+        </div>
+      </div>
+
+      <section class="editor-view" id="design-view" role="tabpanel">
+        <div class="canvas-toolbar">
+          <div><span class="live-dot"></span><b>معاينة مباشرة</b><span class="canvas-subtitle">تتحدث مع كل تعديل</span></div>
+          <div class="device-picker"><span>▯</span><span id="preview-platform">Android + iOS</span></div>
+        </div>
+        <div class="canvas-stage" id="canvas-stage">
+          <div class="phone-frame" id="phone-frame">
+            <div class="phone-camera"><span></span></div>
+            <div class="phone-statusbar"><span>9:41</span><span>● ▰</span></div>
+            <div class="phone-appbar"><span id="preview-app-name">تطبيقي الأول</span><span>⋮</span></div>
+            <div class="phone-content" id="phone-content" aria-label="معاينة شاشة التطبيق"></div>
+            <div class="phone-navigation"><span></span></div>
+          </div>
+          <div class="canvas-note"><span class="note-icon">↙</span><span>اسحب بلوكاً من صندوق الأدوات<br>أو اضغط عليه لإضافته</span></div>
+          <div class="canvas-zoom"><button type="button" id="zoom-out" aria-label="تصغير المعاينة">−</button><span id="zoom-label">100%</span><button type="button" id="zoom-in" aria-label="تكبير المعاينة">＋</button></div>
+        </div>
+      </section>
+
+      <section class="editor-view logic-view is-hidden" id="logic-view" role="tabpanel" hidden>
+        <div class="logic-intro">
+          <div><span class="overline">المحرّك السلوكي</span><h2>ماذا يحدث عند الضغط؟</h2><p>كوّن سلوك الزر من بلوكات متصلة، ثم جرّبه في معاينة الهاتف.</p></div>
+          <span class="logic-illustration">⌘</span>
+        </div>
+        <div class="logic-workspace">
+          <div class="event-stack">
+            <div class="event-block">
+              <span class="event-icon">⚡</span>
+              <div><small>حدث</small><strong>عند الضغط على الزر</strong></div>
+              <select id="event-target" aria-label="الزر الذي يشغّل هذا الحدث"></select>
+            </div>
+            <div class="event-connector"></div>
+            <div class="action-list" id="action-list" aria-label="بلوكات الأوامر">
+              <div class="empty-actions" id="empty-actions">اسحب بلوك أمر من صندوق الأدوات وأفلته هنا</div>
+            </div>
+            <button type="button" class="add-action-hint" data-open-logic>＋ أضف بلوك أمر</button>
+          </div>
+          <div class="logic-help-card"><span>ⓘ</span><p>كل أمر هنا يتحول إلى كود Dart/Flutter عند تصدير المشروع.</p></div>
+        </div>
+      </section>
+
+      <section class="editor-view component-view is-hidden" id="component-view" role="tabpanel" hidden>
+        <div class="component-toolbar">
+          <div><span class="overline">Flutter Widgets</span><h2>مكونات الشاشة</h2><p>أدر العناصر التي ستظهر في التطبيق النهائي.</p></div>
+          <button class="top-button export-button" id="open-component-picker" type="button">＋ إضافة مكوّن</button>
+        </div>
+        <div class="component-manager">
+          <div class="component-manager-heading"><span>العنصر</span><span>النوع</span><span>تحرير</span></div>
+          <div id="component-tree" class="component-tree"></div>
+          <div class="component-manager-note"><span>✳</span> تتحول هذه المكونات إلى Widgets أصلية في Flutter عند التصدير.</div>
+        </div>
+      </section>
+
+      <div class="workspace-status"><button class="run-button" id="run-preview" type="button"><span>▶</span> Run</button><span class="source-file">⌘ <span id="bottom-file-name">main.dart</span></span><span class="run-status"><i></i> جاهز للتعديل</span><span id="component-count">0 مكونات</span></div>
+    </section>
+
+    <aside class="inspector panel">
+      <div class="inspector-heading"><div><span class="overline">لوحة الخصائص</span><h2 id="inspector-title">إعدادات المشروع</h2></div><button class="settings-mark" id="show-project-settings" type="button" aria-label="إعدادات المشروع">⚙</button></div>
+      <section class="inspector-section" id="project-inspector">
+        <div class="section-label"><span>▧</span> هوية التطبيق</div>
+        <label class="field-label" for="app-label">اسم التطبيق على الهاتف</label>
+        <input class="field-input" id="app-label" type="text" value="تطبيقي الأول" maxlength="40">
+        <label class="field-label" for="package-id">معرّف الحزمة</label>
+        <input class="field-input ltr-input" id="package-id" type="text" value="com.sketchlime.myapp" spellcheck="false">
+        <small class="field-hint">مثال: com.example.myapp</small>
+        <label class="field-label" for="theme-color">لون التطبيق الأساسي</label>
+        <div class="color-field"><input id="theme-color" type="color" value="#00e676"><span id="theme-color-value">#00E676</span></div>
+      </section>
+      <section class="inspector-section component-properties is-hidden" id="component-inspector" hidden>
+        <div class="section-label"><span id="selected-icon">T</span> خصائص العنصر</div>
+        <div class="selected-type" id="selected-type">نص</div>
+        <label class="field-label" for="component-text">المحتوى</label>
+        <textarea class="field-input component-textarea" id="component-text" rows="3" maxlength="120"></textarea>
+        <div id="component-text-style-field">
+          <label class="field-label" for="component-text-style">أسلوب النص</label>
+          <select class="field-input" id="component-text-style"><option value="body">نص عادي</option><option value="title">عنوان</option></select>
+        </div>
+        <div id="component-color-field">
+          <label class="field-label" for="component-color">لون العنصر</label>
+          <div class="color-field"><input id="component-color" type="color" value="#00e676"><span id="component-color-value">#00E676</span></div>
+        </div>
+        <button class="delete-button" id="delete-component" type="button">حذف العنصر <span>⌫</span></button>
+      </section>
+      <div class="inspector-divider"></div>
+      <div class="build-info">
+        <span class="build-info-icon">◇</span>
+        <div><b>Android · Java &nbsp;|&nbsp; iPhone · Swift</b><p>اختر Flutter/Dart أو لغة المنصة الأصلية. يلزم Android SDK أو Flutter SDK أو macOS وXcode للبناء.</p></div>
+      </div>
+      <div class="inspector-footer"><span>الإصدار</span><b>0.1.0 · تجريبي</b></div>
+    </aside>
+  </main>
+  <dialog class="account-dialog project-name-dialog" id="project-name-dialog" aria-labelledby="project-name-dialog-title">
+    <div class="dialog-heading"><div><span class="overline">مكتبة SketchLime</span><h2 id="project-name-dialog-title">مشروع جديد</h2></div><button type="button" class="dialog-close" id="close-project-name-dialog" aria-label="إغلاق">×</button></div>
+    <form class="project-name-form" id="project-name-form">
+      <label class="field-label" for="project-name-input">اسم المشروع</label>
+      <input class="field-input" id="project-name-input" type="text" maxlength="40" value="مشروعي الجديد" required>
+      <div class="project-name-actions"><button class="account-secondary" id="cancel-project-name" type="button">إلغاء</button><button class="account-primary" id="submit-project-name" type="submit">إنشاء المشروع</button></div>
+    </form>
+  </dialog>
+  <dialog class="component-dialog export-dialog" id="export-dialog" aria-labelledby="export-dialog-title">
+    <div class="dialog-heading"><div><span class="overline">تنزيل المشروع</span><h2 id="export-dialog-title">اختر صيغة التطبيق</h2></div><button type="button" class="dialog-close" id="close-export-dialog" aria-label="إغلاق">×</button></div>
+    <p class="dialog-description">نزّل ملفات المصدر وافتحها بأداة التطوير المناسبة. البناء النهائي يحتاج SDK المنصة.</p>
+    <div class="export-options">
+      <button class="export-option" type="button" data-export-format="flutter"><span class="export-option-icon">D</span><span><b>Flutter · Dart</b><small>لـ Android وiOS · يتطلب إعداد المنصة بالأمر داخل README قبل فتحه في Android Studio</small></span><i>↓</i></button>
+      <button class="export-option" type="button" data-export-format="android-studio"><span class="export-option-icon android">A</span><span><b>Android · Java (Android Studio)</b><small>تطبيق Android أصلي بلغة Java بصيغة Gradle</small></span><i>↓</i></button>
+      <button class="export-option" type="button" data-export-format="swift"><span class="export-option-icon swift">S</span><span><b>iPhone · SwiftUI (Xcode)</b><small>تطبيق iPhone أصلي بلغة Swift · يتطلب macOS وXcode للبناء</small></span><i>↓</i></button>
+    </div>
+  </dialog>
+  <dialog class="account-dialog" id="account-dialog" aria-labelledby="account-dialog-title">
+    <div class="dialog-heading">
+      <img class="account-auth-logo" src="imgs/icon.png" alt="SketchLime">
+      <div class="account-dialog-heading-copy"><span class="overline">حفظ واستعادة المشاريع</span><h2 id="account-dialog-title">حساب SketchLime</h2><p class="account-auth-description" id="account-auth-description"></p></div>
+      <button type="button" class="dialog-close" id="close-account-dialog" aria-label="إغلاق">×</button>
+    </div>
+    <section class="account-section" id="account-signed-out">
+      <p class="account-notice" id="account-config-status" role="status" hidden></p>
+      <form id="account-form" novalidate>
+        <div class="account-field-group account-email-group" id="account-email-group">
+          <label class="field-label" for="account-email">البريد الإلكتروني</label>
+          <div class="account-email-input">
+            <input class="field-input ltr-input" id="account-email" type="email" autocomplete="email" placeholder="youremail@gmail.com" aria-describedby="account-email-error" required>
+            <span class="account-field-warning" id="account-email-warning" aria-hidden="true" hidden>!</span>
+          </div>
+          <p class="account-email-error" id="account-email-error" role="alert" hidden></p>
+        </div>
+        <div class="account-field-group account-password-group" id="account-password-group">
+          <label class="field-label" for="account-password">كلمة السر</label>
+          <div class="account-password-input">
+            <input class="field-input ltr-input" id="account-password" type="password" autocomplete="current-password" placeholder="••••••••" minlength="8" aria-describedby="account-password-error" required>
+            <span class="account-field-warning" id="account-password-warning" aria-hidden="true" hidden>!</span>
+            <button class="account-password-toggle" id="account-password-toggle" type="button" aria-label="إظهار كلمة المرور" aria-pressed="false">
+              <img id="account-password-icon" src="imgs/Visibility_1.png" alt="">
+            </button>
+          </div>
+          <p class="account-password-error" id="account-password-error" role="alert" hidden></p>
+        </div>
+        <button type="button" class="account-form-link" id="reset-password">نسيت كلمة المرور؟</button>
+        <button class="account-primary" id="account-submit" type="submit">إنشاء حساب</button>
+      </form>
+      <div class="account-form-links">
+        <span id="account-mode-copy">لا أملك حساباً؟</span>
+        <button type="button" id="account-mode-switch">إنشاء حساب</button>
+      </div>
+      <div class="account-auth-divider" aria-hidden="true"><span>أو</span></div>
+      <button class="account-google-button" id="account-google-signin" type="button">
+        <span>المتابعة باستخدام Google</span>
+        <span class="account-google-mark" aria-hidden="true">G</span>
+      </button>
+      <p class="account-status" id="account-auth-status" role="status" aria-live="polite"></p>
+    </section>
+    <section class="account-section is-hidden" id="account-signed-in" hidden>
+      <div class="account-user"><span class="account-user-icon">✓</span><div><small>تم تسجيل الدخول باسم</small><strong id="account-user-email"></strong></div></div>
+      <p class="account-description">يمكن لهذا الحساب حفظ مشروع واحد في السحابة. الحفظ والاستعادة يتمان عند طلبك فقط.</p>
+      <div class="cloud-actions">
+        <button class="account-primary" id="cloud-save" type="button">حفظ في حسابي</button>
+        <button class="account-secondary" id="cloud-restore" type="button">استعادة من حسابي</button>
+      </div>
+      <p class="account-status" id="cloud-status" role="status" aria-live="polite"></p>
+      <button class="account-signout" id="account-signout" type="button">تسجيل الخروج</button>
+    </section>
+    <p class="account-privacy">لا تحفظ SketchLime كلمة مرورك. تدير Firebase تسجيل الدخول، وتقيّد قواعد Firestore المشروع بحساب مالكه.</p>
+  </dialog>
+  <dialog class="component-dialog" id="component-dialog" aria-labelledby="component-dialog-title">
+    <div class="dialog-heading"><div><span class="overline">كتالوج SketchLime</span><h2 id="component-dialog-title">إضافة Widget</h2></div><button type="button" class="dialog-close" id="close-component-picker" aria-label="إغلاق">×</button></div>
+    <p class="dialog-description">اختر عنصراً لإضافته إلى واجهة Flutter.</p>
+    <div class="dialog-widget-grid">
+      <button class="dialog-widget" type="button" data-component-type="text"><span>T</span><b>Text</b><small>نص وعناوين</small></button>
+      <button class="dialog-widget" type="button" data-component-type="button"><span>▭</span><b>Button</b><small>زر قابل للتفاعل</small></button>
+      <button class="dialog-widget" type="button" data-component-type="input"><span>⌨</span><b>TextField</b><small>إدخال المستخدم</small></button>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="firebase-config.js"></script>
+  <script src="script.js"></script>
+  <script src="project-library.js"></script>
+  <script src="firebase-auth.js"></script>
+</body>
+</html>

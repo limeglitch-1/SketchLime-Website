@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/projects/{projectId} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == userId;
+      }
+
+      allow read: if isOwner() && projectId == 'current';
+      allow create, update: if isOwner()
+        && projectId == 'current'
+        && request.resource.data.keys().hasOnly(['schemaVersion', 'project', 'updatedAt'])
+        && request.resource.data.keys().hasAll(['schemaVersion', 'project', 'updatedAt'])
+        && request.resource.data.schemaVersion == 1
+        && request.resource.data.project is map
+        && request.resource.data.updatedAt is timestamp;
+    }
+  }
+}
